@@ -1,0 +1,92 @@
+<!-- Main Footer -->
+<footer class="kf-footer">
+    <div class="container-fluid-lg">
+
+        <div class="footer-box">
+            <div class="footer-grid">
+
+                <!-- Customer Service -->
+                <div class="footer-col footer-col-service">
+                    <div class="col-head">
+                        <h5>Customer Service</h5>
+                    </div>
+                    <div class="col-links always-open">
+                        <ul>
+                            <li><a routerLink="/Contact-Us">Contact Us</a></li>
+                            <li><a routerLink="/page/about-us">About Us</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <!-- Policy -->
+                <div class="footer-col" (click)="toggle('useful_link')">
+                    <div class="col-head" [class.open]="active['useful_link']">
+                        <h5>Policy</h5>
+                        <i class="ri-add-line mob-toggle"></i>
+                    </div>
+                    <div class="col-links" [class.expanded]="active['useful_link']">
+                        <ul>
+                            <li><a routerLink="/shipping-returns">Shipping &amp; Returns</a></li>
+                            <li><a routerLink="/return-policy">Return Policy</a></li>
+                            <li><a routerLink="/privacy-policy">Privacy Policy</a></li>
+                            <li><a routerLink="/term-condition">Terms &amp; Conditions</a></li>
+                            <li><a routerLink="/refund-cancellation">Refund &amp; Cancellation</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Shop -->
+                <div class="footer-col" (click)="toggle('collections')">
+                    <div class="col-head" [class.open]="active['collections']">
+                        <h5>Shop</h5>
+                        <i class="ri-add-line mob-toggle"></i>
+                    </div>
+                    <div class="col-links" [class.expanded]="active['collections']">
+                        <app-footer-categories [data]="data"></app-footer-categories>
+                        <ul *ngIf="!data?.footer?.footer_categories?.length">
+                            <li><a routerLink="/collections/activewear">Activewear</a></li>
+                            <li><a routerLink="/collections/men">Men</a></li>
+                            <li><a routerLink="/collections/women">Women</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Our Store -->
+                <div class="footer-col footer-col-store">
+                    <div class="col-head">
+                        <h5>Our Store</h5>
+                    </div>
+                    <div class="col-links always-open">
+                        <ul class="store-info">
+                            <li>
+                                KISMATECH SOFTWARE PVT LTD<br>
+                                Shop No SF-92, Gaur City Center<br>
+                                Sector 4 Greater Noida West<br>
+                                Noida, Gautambuddha Nagar<br>
+                                Uttar Pradesh - 201301
+                            </li>
+                            <li class="store-contact">
+                                Tel: <a href="tel:+919971582112">+91 99715 82112</a><br>
+                                Email: <a href="mailto:kismatech.info&#64;gmail.com">kismatech.info&#64;gmail.com</a><br>
+                                GST: 09AALCK5505C1ZN
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Bottom copyright band -->
+        <div class="kf-copyright-bar">
+            <p>Copyright 2026 &copy; KISMATECH SOFTWARE PVT LTD</p>
+        </div>
+
+    </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-to-top-btn" [class.show]="showBackToTop" (click)="scrollToTop()" type="button" aria-label="Back to top">
+    <span class="btt-arrow">&#8593;</span>
+</button>
